@@ -1,0 +1,7 @@
+{
+  "name": "WhatsChat Offline & Schedule",
+  "description": "WhatsApp-style offline-first chat with scheduled message delivery, queue management, and delivery status tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
